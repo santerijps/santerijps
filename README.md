@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Here are some of the projects I'm currently working on currently:
+Here are some of the projects I'm currently working on:
 
 - [sanatheos](https://github.com/santerijps/sanatheos): a very fast online Bible reader
 - [nomad](https://github.com/santerijps/nomad): a static site generator that embeds every resource into the HTML files directly
